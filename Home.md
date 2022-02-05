@@ -29,5 +29,5 @@ family. Users will have the ability to create photo albums, upload, view, edit/u
 ## 4. Feed
 * All users can see the most recent posts written by all users.
 
-![Pix-ls database schema](https://myoctocat.com/assets/images/base-octocat.svg)
+![Pix-ls database schema](https://github.com/hamletv/pix-ls/blob/main/frontend/public/pix_db.png)
 
