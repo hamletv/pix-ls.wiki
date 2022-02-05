@@ -26,8 +26,6 @@ family. Users will have the ability to create photo albums, upload, view, edit/u
 * Logged in users can write comments on posts.
 * Logged in users can edit and delete their own comments.
 
-## 4. Feed
-* All users can see the most recent posts written by all users.
-
+## [Database schema](wiki/Home)
 ![Pix-ls database schema](https://github.com/hamletv/pix-ls/blob/main/frontend/public/pix_db.png)
 
