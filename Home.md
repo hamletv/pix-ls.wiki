@@ -29,5 +29,5 @@ family. Users will have the ability to create photo albums, upload, view, edit/u
 ## 4. Feed
 * All users can see the most recent posts written by all users.
 
-
+![Alt text](../REDUX/pix_db.png?raw=true "Title")
 
