@@ -27,5 +27,5 @@ family. Users will have the ability to create photo albums, upload, view, edit/u
 * Logged in users can edit and delete their own comments.
 
 ## [Database schema](wiki/Home)
-![Pix-ls database schema](https://github.com/hamletv/pix-ls/blob/main/frontend/public/pix_db.png)
+![Pix-ls database schema](https://github.com/hamletv/pix-ls/blob/main/frontend/public/images/pix_db.png)
 
