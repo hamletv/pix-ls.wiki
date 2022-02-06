@@ -17,10 +17,10 @@ family. Users will have the ability to create photo albums, upload, view, edit/u
 * Logged in users can update photos.
 * Logged in users can delete their photos.
 
-## 2. Photo Collections
-* Logged in users can create collections.
-* Logged in users can update their collections.
-* Logged in users can delete their collections.
+## 2. Photo Albums
+* Logged in users can create albums.
+* Logged in users can update their albums.
+* Logged in users can delete their albums.
 
 ## 3. Comments
 * Logged in users can write comments on posts.
